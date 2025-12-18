@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 0;
+}
+
+/* Header */
+.site-header {
+    background-color: black;
+    padding: 10px;
+    color: white;
+}
+
+.site-header h1 {
+    font-size: 72px;
+}
+
+/* Main content */
+.content {
+    padding: 10px;
+}
+
+/* Sections */
+.section {
+    background-color: orange;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* Headings */
+h2 {
+    font-size: 18px;
+}
+
+/* List */
+.basic-list {
+    margin-left: 20px;
+}
+
+/* Image */
+.content-image {
+    width: 300px;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: green;
+    padding: 10px;
+    text-align: center;
+}
